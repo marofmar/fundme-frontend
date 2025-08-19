@@ -1,4 +1,7 @@
-🔗 Web3 Integration:
+[contract location]
+https://github.com/marofmar/FundMeForFun/blob/main/README.md
+
+ 🔗 Web3 Integration:
   - Connects to MetaMask wallet
   - Automatically switches to zkSync Sepolia network
   - Real-time wallet connection status
